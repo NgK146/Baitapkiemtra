@@ -6,4 +6,4 @@ so_thu_hai = float(input("Nhập số thứ hai: "))
 tich = so_thu_nhat * so_thu_hai
 
 # Hiển thị kết quả
-print(f"Kết quả: {so_thu_nhat} x {so_thu_hai} = {tich}")
+print(f"Kết quả: {so_thu_ba} x {so_thu_hai} = {tich}")
